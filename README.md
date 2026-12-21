@@ -4,6 +4,7 @@
 ![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero%20(stdlib%20only)-success.svg)
 [![Tests](https://img.shields.io/badge/Tests-37/37%20Passing-brightgreen.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505399.svg)](https://doi.org/10.5281/zenodo.25505399)
 
 ```text
   ____ ___  ____   ____  ___  _   _    _
