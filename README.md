@@ -1,4 +1,4 @@
-# Gorgona v0.2.0 - Deterministic Guardrail Engine for Autonomous AI Agents
+# Gorgona v0.2.1 - Deterministic Guardrail Engine for Autonomous AI Agents
 
 ![Python >= 3.10](https://img.shields.io/badge/Python->=3.10-blue.svg)
 ![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero%20(stdlib%20only)-success.svg)
@@ -12,7 +12,7 @@
 | |__| |_| |  _ <| |_| | |_| | |\  |/ ___ \
  \____\___/|_| \_\\____|\___/|_| \_/_/   \_\
 
-  GORGONA v0.2.0 - Autonomous Agent Guardrail Engine
+  GORGONA v0.2.1 - Autonomous Agent Guardrail Engine
   Turn runaway AI agents to stone.
 ```
 
