@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "gorgona: Deterministic Zero-Dependency Runtime Guardrails for Multi-Agent Workflows"
+version: "0.2.1"
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/adrianpeticila/gorgona"
+authors:
+  - family-names: Peticila
+    given-names: Adrian M.
+    orcid: "https://orcid.org/0009-0005-9601-9527"

@@ -1,0 +1,9 @@
+.gitignore export-ignore
+.gitattributes export-ignore
+.DS_Store export-ignore
+fix_open.py export-ignore
+fix_tests.py export-ignore
+strip_whitespace.py export-ignore
+audit_v2.md export-ignore
+lab/ export-ignore
+lab/** export-ignore

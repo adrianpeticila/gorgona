@@ -1,7 +1,7 @@
 """Gorgona: Deterministic guardrail engine and execution discipline for autonomous AI agents."""
 
-__version__ = "0.2.0"
-__author__ = "Adrian Peticila"
+__version__ = "0.2.1"
+__author__ = "Adrian M. Peticila"
 
 from gorgona.guards.exposure import ExposureGuard
 from gorgona.guards.isolation import IsolationGuard

@@ -1,0 +1,21 @@
+{
+  "title": "gorgona: Deterministic Zero-Dependency Runtime Guardrails for Multi-Agent Workflows",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Peticila, Adrian M.",
+      "orcid": "0009-0005-9601-9527"
+    }
+  ],
+  "description": "gorgona is a zero-dependency Python command-line tool and library built on the standard library. It provides deterministic runtime guardrails for multi-agent workflows, including secret and forbidden-file scanning (ExposureGuard), cross-brand boundary isolation checks (IsolationGuard), text and Unicode artifact cleaning (TextCleanerGuard), and markdown memory graph cycle and orphan validation (MemoryGraphGuard). This software is independent software engineering work by Adrian M. Peticila (ORCID 0009-0005-9601-9527) and is unrelated to horticultural science or civil engineering publications.",
+  "access_right": "open",
+  "keywords": [
+    "python",
+    "guardrails",
+    "static-analysis",
+    "secret-scanning",
+    "agent-safety",
+    "software"
+  ]
+}

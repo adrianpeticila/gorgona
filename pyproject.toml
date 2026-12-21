@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gorgona"
-version = "0.2.0"
+version = "0.2.1"
 description = "Deterministic guardrails and execution discipline for autonomous AI agents."
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [
-    {name = "Adrian Peticila", email = "adrian@peticila.ro"}
+    {name = "Adrian M. Peticila", email = "adrian@peticila.ro"}
 ]
 keywords = ["ai", "agents", "guardrails", "deterministic", "router", "safety"]
 classifiers = [
