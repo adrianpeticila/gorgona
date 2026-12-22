@@ -136,6 +136,18 @@ Run the test suite using `unittest`:
 python -m unittest discover tests
 ```
 
+
+## Citation
+
+If you use Gorgona in your work or research, please cite the Zenodo archive (metadata also available in [`CITATION.cff`](CITATION.cff)):
+
+- **Concept DOI (all versions):** [`10.5281/zenodo.25505399`](https://doi.org/10.5281/zenodo.25505399)
+- **Version DOI (`v0.2.1`):** [`10.5281/zenodo.25505400`](https://doi.org/10.5281/zenodo.25505400)
+- **Author:** Adrian M. Peticila (ORCID [`0009-0005-9601-9527`](https://orcid.org/0009-0005-9601-9527))
+- **License:** MIT
+
+*Disambiguation: Independent software engineering work by Adrian M. Peticila. Unrelated to horticultural science or civil engineering publications by similarly named authors.*
+
 ## Sponsor
 
 Gorgona is free and stays free. Sponsorships cover CI/CD compute and ongoing maintenance of my open-source work.
